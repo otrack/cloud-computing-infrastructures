@@ -26,7 +26,7 @@ A `JChannel` contains a set of addresses, or `View`, that change over time.
 This class allows to send message to one or more nodes in the current `View`.
 It also permit to register a `Listener` to get notified of a new incoming message, or a view change.
 
-**[Task]** To understand the basics of JGroups, follow the online tutorial available [here](http://www.jgroups.org/manual5/index.html).
+**[Task]** To understand the basics of JGroups, follow the online tutorial available [here](http://www.jgroups.org/manual5/index.html#RunningTheDemo).
 
 ## 2. Provided code
 
