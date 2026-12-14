@@ -32,7 +32,7 @@ The course is given in the curriculum of [Télécom SudParis](https://www.teleco
 1. [Introduction to cloud computing](https://drive.google.com/open?id=1jejBazViLenC7e80XI1guqZ_a2xo0aEr1wUV9YvBcZ0)
 2. [Principles of cluster sharing, and Kubernetes](lectures/kubernetes.pdf)
 3. [Data distribution](https://drive.google.com/open?id=1s0LRrodaYDGN3xfGit6VR9KYeoAoeRbhELBaYFHaoDU)
-4. [Shared objects & consistency](exercices/data-consistency.pdf)
+4. [Shared objects & consistency](lectures/data-consistency.pdf)
 5. [Protocols for data replication](https://drive.google.com/open?id=1UFOoTEHiyxdb0u_O37P1m9cKHT6bXEcTkdgF4mmwl3Q)
 6. [Hardware virtualization (by Mathieu Bacou)](https://www-public.imtbs-tsp.eu/~mbacou/cours#lecture-hardware-virtualization-main)
 7. [Operating system-level virtualization (by Mathieu Bacou)](https://www-public.imtbs-tsp.eu/~mbacou/cours#lecture-os-virtualization-main)
