@@ -37,7 +37,7 @@ The course is given in the curriculum of [Télécom SudParis](https://www.teleco
 6. [Hardware virtualization (by Mathieu Bacou)](https://www-public.imtbs-tsp.eu/~mbacou/cours#lecture-hardware-virtualization-main)
 7. [Operating system-level virtualization (by Mathieu Bacou)](https://www-public.imtbs-tsp.eu/~mbacou/cours#lecture-os-virtualization-main)
 8. [Serverless computing (by Mathieu Bacou)](https://www-public.imtbs-tsp.eu/~mbacou/cours#lecture-serverless-main)
-9. [Coordination kernels](https://docs.google.com/presentation/d/1jVuYezqp9AgxTaNHWIiAlw5GpgQ0SLBDPNBAQFneOys/edit?usp=sharing)
+9. [Coordination kernels](lectures/coordination-kernels.pdf)
 10. [Conflict-free replicated data types](https://docs.google.com/presentation/d/1UmvXHwi_zpJ6IB6Zozf5mi3mZdBpk_TQIrAn76iMGFg/edit?usp=drive_link)
 11. [The Paxos protocol](https://docs.google.com/presentation/d/1-P4nD8p2uiumkISj3BZ0GFsIvnqvofG3RUxbOYgi_2g/edit?usp=sharing)
 12. [Distributed transactional systems](https://docs.google.com/presentation/d/10pC5K4Sb4XG5U-CFqbPb3e9220ZcYbKLiWtxCVKSx9k/edit?usp=sharing)
